@@ -1,5 +1,6 @@
 ﻿namespace MiniPipeline.Models
 {
+#nullable disable
     public class Request
     {
         public string Path { get; set; }
